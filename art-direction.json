@@ -1,0 +1,29 @@
+{
+  "projeto": "Portfólio Pessoal - João Pedro",
+  "design_system": {
+    "nome": "Fluxora Design System",
+    "referencia": "https://ds.asimov.academy/design-systems/fluxora-design-system/design-system.html#overview",
+    "paleta": {
+      "fundo_principal": "#0a0a0a",
+      "destaque_primario": "#60a5fa",
+      "destaque_forte": "#3b82f6",
+      "destaque_claro": "#93c5fd"
+    }
+  },
+  "assets_visuais": [
+    {
+      "arquivo": "assets/img/hero-dev.jpg",
+      "estilo": "retrato editorial tech em dark mode",
+      "iluminacao": "luz de recorte azul elétrica (#60a5fa / #3b82f6) em fundo preto obsidiana",
+      "ambiente": "mesa de vidro fumê com monitor curvo exibindo código desfocado",
+      "restricoes": ["sem texto", "sem marcas d'água"]
+    },
+    {
+      "arquivo": "assets/img/glass-sphere.jpg",
+      "estilo": "ilustração 3D minimalista glassmorphism",
+      "elementos": ["esfera geométrica facetada translúcida", "ondas de rede de dados azuis"],
+      "fundo": "#0a0a0a",
+      "restricoes": ["sem texto", "sem marcas d'água"]
+    }
+  ]
+}

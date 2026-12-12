@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fluxora Design System — Documentação do Portfólio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/tokens.css">
+  <link rel="stylesheet" href="../css/styles.css">
+  <style>
+    .ds-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+      gap: 1.25rem;
+      margin-top: 1.5rem;
+    }
+    .ds-swatch {
+      border-radius: var(--radius-lg);
+      background: var(--bg-frosted);
+      padding: 1rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+    }
+    .ds-color-box {
+      height: 68px;
+      border-radius: var(--radius-md);
+      border: 1px solid var(--border-hairline);
+    }
+    .ds-code {
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      color: var(--text-muted);
+    }
+    .ds-type-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 1rem;
+      padding-block: 1.25rem;
+      border-top: 1px solid var(--border-hairline);
+    }
+  </style>
+</head>
+<body>
+  <div class="fluxora-backdrop" aria-hidden="true">
+    <div class="fluxora-veil"></div>
+  </div>
+  <div class="fluxora-grid-bg" aria-hidden="true"></div>
+
+  <header class="site-header is-stuck">
+    <nav class="container navbar">
+      <a href="../index.html" class="brand-link">
+        <span class="brand-mark border-gradient">
+          <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24">
+            <path fill="currentColor" d="M11.811 6.727C12.825 4.909 13.331 4 14.09 4c.757 0 1.264.909 2.277 2.727l.262.47c.288.517.432.775.657.945c.224.17.504.234 1.063.36l.51.116c1.967.445 2.95.667 3.185 1.42s-.437 1.537-1.778 3.106l-.347.406c-.381.445-.572.668-.658.944s-.057.573 0 1.168l.053.541c.203 2.094.305 3.14-.308 3.605s-1.534.041-3.377-.807l-.476-.22c-.524-.24-.786-.361-1.063-.361c-.278 0-.54.12-1.063.361l-.477.22c-1.842.848-2.763 1.272-3.376.807s-.511-1.511-.309-3.605l.053-.541c.057-.595.086-.892 0-1.168s-.276-.498-.657-.944l-.347-.406C6.57 11.575 5.9 10.79 6.135 10.038s1.218-.975 3.185-1.42l.51-.116c.559-.126.838-.19 1.063-.36s.368-.428.656-.945z"></path>
+          </svg>
+        </span>
+        <span class="brand-name">Fluxora × João Pedro</span>
+      </a>
+      <div class="nav-actions">
+        <a href="../index.html" class="btn-primary">← Voltar ao Portfólio</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container" style="padding-block: 3.5rem 5rem;">
+    <div class="hero-header" style="margin-bottom: 3.5rem;">
+      <div class="announcement-pill border-gradient" style="margin-bottom: 1.25rem;">
+        <span class="announcement-badge">Design System</span>
+        <span>Base: Fluxora (ds.asimov.academy)</span>
+      </div>
+      <h1 class="hero-title" style="font-size: clamp(2.1rem, 4.5vw, 3.75rem);">
+        Tokens e Componentes Reutilizáveis
+      </h1>
+      <p class="hero-lead">
+        Especificação visual extraída do Fluxora Design System e implementada em CSS puro (<code style="color: var(--accent-blue-light);">css/tokens.css</code>) para o portfólio de João Pedro.
+      </p>
+    </div>
+
+    <!-- Cores -->
+    <section class="outer-glass-panel border-gradient" style="margin-bottom: 2.5rem;">
+      <div class="section-header-meta" style="margin-bottom: 0.75rem;">
+        <span>Foundations · Cores</span>
+        <span>(01)</span>
+      </div>
+      <div class="fade-rule"></div>
+      <h2 style="margin-top: 1.25rem; font-size: 2rem; font-weight: 400; letter-spacing: -0.03em;">Paleta de Cores</h2>
+
+      <div class="ds-grid">
+        <div class="ds-swatch border-gradient">
+          <div class="ds-color-box" style="background: #0a0a0a;"></div>
+          <div>
+            <strong>Page / Obsidian</strong>
+            <p class="ds-code">--bg-page: #0a0a0a</p>
+          </div>
+        </div>
+        <div class="ds-swatch border-gradient">
+          <div class="ds-color-box" style="background: #60a5fa;"></div>
+          <div>
+            <strong>Accent Blue</strong>
+            <p class="ds-code">--accent-blue: #60a5fa</p>
+          </div>
+        </div>
+        <div class="ds-swatch border-gradient">
+          <div class="ds-color-box" style="background: #3b82f6;"></div>
+          <div>
+            <strong>Accent Strong</strong>
+            <p class="ds-code">--accent-blue-strong: #3b82f6</p>
+          </div>
+        </div>
+        <div class="ds-swatch border-gradient">
+          <div class="ds-color-box" style="background: linear-gradient(90deg, #60a5fa, #93c5fd);"></div>
+          <div>
+            <strong>Accent Gradient</strong>
+            <p class="ds-code">--accent-gradient</p>
+          </div>
+        </div>
+        <div class="ds-swatch border-gradient">
+          <div class="ds-color-box" style="background: var(--glass-gradient);"></div>
+          <div>
+            <strong>Glass Gradient (225deg)</strong>
+            <p class="ds-code">--glass-gradient</p>
+          </div>
+        </div>
+        <div class="ds-swatch border-gradient">
+          <div class="ds-color-box" style="background: var(--light-card-gradient);"></div>
+          <div>
+            <strong>Light Stat Surface</strong>
+            <p class="ds-code">--light-card-gradient</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tipografia -->
+    <section class="outer-glass-panel border-gradient" style="margin-bottom: 2.5rem;">
+      <div class="section-header-meta" style="margin-bottom: 0.75rem;">
+        <span>Foundations · Tipografia</span>
+        <span>(02)</span>
+      </div>
+      <div class="fade-rule"></div>
+      <h2 style="margin-top: 1.25rem; margin-bottom: 1.5rem; font-size: 2rem; font-weight: 400; letter-spacing: -0.03em;">Escala Tipográfica (Inter)</h2>
+
+      <div class="ds-type-row">
+        <span class="ds-code">Display / 76px</span>
+        <span style="font-size: 3rem; letter-spacing: -0.04em;">Jornada.</span>
+      </div>
+      <div class="ds-type-row">
+        <span class="ds-code">Hero H1 / 72px</span>
+        <span style="font-size: 2.25rem; letter-spacing: -0.04em;">João Pedro.</span>
+      </div>
+      <div class="ds-type-row">
+        <span class="ds-code">Body Lead / 18px</span>
+        <span style="font-size: 1.125rem; color: var(--text-secondary);">Desenvolvimento de Sistemas • 1º Ano EM</span>
+      </div>
+      <div class="ds-type-row">
+        <span class="ds-code">Monospace / 11px</span>
+        <code style="font-family: var(--font-mono); color: var(--accent-blue-light);">const curso = "Desenvolvimento de Sistemas";</code>
+      </div>
+    </section>
+
+    <!-- Botões e Superfícies -->
+    <section class="outer-glass-panel border-gradient">
+      <div class="section-header-meta" style="margin-bottom: 0.75rem;">
+        <span>Components · Ações &amp; Pílulas</span>
+        <span>(03)</span>
+      </div>
+      <div class="fade-rule"></div>
+      <h2 style="margin-top: 1.25rem; margin-bottom: 1.5rem; font-size: 2rem; font-weight: 400; letter-spacing: -0.03em;">Botões, Badges e Bordas</h2>
+
+      <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 1.25rem;">
+        <button type="button" class="btn-primary">Botão Primário</button>
+        <div class="btn-glass-wrap">
+          <button type="button" class="btn-glass border-gradient">Botão Glass + Glow</button>
+          <span class="btn-glass-glow" aria-hidden="true"></span>
+        </div>
+        <button type="button" class="btn-gradient border-gradient">CTA Gradiente</button>
+        <span class="status-pill border-gradient"><span class="status-dot"></span>Status Online</span>
+        <span class="accent-tag border-gradient">Tag Azul</span>
+        <span class="glass-chip border-gradient">Glass Chip</span>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
